@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>로또 번호 생성기</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <!-- 왼쪽 여백: 고양이 이미지 -->
+        <aside class="margin-images margin-left" aria-hidden="true">
+            <img src="https://placekitten.com/320/400" alt="고양이" class="margin-img">
+            <img src="https://placekitten.com/320/420" alt="고양이" class="margin-img margin-img-second">
+        </aside>
+
+        <div class="container">
+            <header>
+                <div class="header-images">
+                    <img src="https://placekitten.com/800/250" alt="" class="header-bg-img" aria-hidden="true">
+                </div>
+                <div class="header-content">
+                    <h1>🎰 로또 번호 생성기</h1>
+                    <p class="subtitle">당신의 행운의 번호를 생성하세요!</p>
+                </div>
+            </header>
+
+            <main>
+                <div class="controls">
+                    <div class="input-group">
+                        <label for="setCount">생성할 세트 수:</label>
+                        <select id="setCount">
+                            <option value="1">1세트</option>
+                            <option value="2">2세트</option>
+                            <option value="3">3세트</option>
+                            <option value="4">4세트</option>
+                            <option value="5" selected>5세트</option>
+                        </select>
+                    </div>
+
+                    <button id="generateBtn" class="btn btn-primary">
+                        <span class="icon">🎲</span>
+                        번호 생성하기
+                    </button>
+
+                    <button id="resetBtn" class="btn btn-secondary">
+                        <span class="icon">🔄</span>
+                        초기화
+                    </button>
+                </div>
+
+                <div id="resultContainer" class="result-container hidden">
+                    <h2>생성된 로또 번호</h2>
+                    <div id="timestamp" class="timestamp"></div>
+                    <div id="lottoNumbers"></div>
+                    <button id="copyAllBtn" class="btn btn-copy">
+                        <span class="icon">📋</span>
+                        모든 번호 복사
+                    </button>
+                </div>
+            </main>
+
+            <footer>
+                <div class="footer-images">
+                    <img src="https://placekitten.com/600/100" alt="" class="footer-img" aria-hidden="true">
+                </div>
+                <div class="footer-content">
+                    <p>💡 팁: 로또는 게임입니다. 적정 범위 내에서 즐기세요.</p>
+                    <p class="small">© 2026 로또 번호 생성기</p>
+                </div>
+            </footer>
+        </div>
+
+        <!-- 오른쪽 여백: 고양이 이미지 -->
+        <aside class="margin-images margin-right" aria-hidden="true">
+            <img src="https://placekitten.com/320/380" alt="고양이" class="margin-img">
+            <img src="https://placekitten.com/320/400" alt="고양이" class="margin-img margin-img-second">
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
